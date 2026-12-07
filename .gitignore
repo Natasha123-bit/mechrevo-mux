@@ -1,0 +1,20 @@
+# Build artifacts
+dist/
+build/
+*.exe
+*.pdb
+*.dll
+
+# Local logs & temporary captures
+*.log
+*.tmp
+*.bak
+*_preview.png
+capture*.png
+
+# Editor / OS
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
